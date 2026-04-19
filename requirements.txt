@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+requests
+pydantic
+pyttsx3
+edge-tts
+fpdf2
+PyMuPDF
+python-docx
+youtube-search-python
+lxml
+Pillow
+fonttools
+defusedxml
